@@ -1,0 +1,8 @@
+# This file is for parity with the backend environment.
+# It is not used by Next.js, but included as requested.
+
+# Example Python tools you might want nearby for dev:
+# httpx
+# python-dotenv
+
+
